@@ -21,11 +21,7 @@ Source code for single-cell multiome (scRNA-seq and scATAC-seq) analysis associa
 
 ## Usage
 
-Run the scripts in numerical order from the repository root. Update input paths and computational resource settings as needed.
-
-The trajectory analysis requires an annotated Seurat object with cell-type labels, the intended UMAP reduction, a precomputed chromVAR assay, and the selected motif list (`motifs_use`). These intermediate preparation steps are not included in this repository.
-
-The scripts are provided as research source code and may require adaptation before execution.
+Run the scripts in numerical order from the repository root. Update input paths and computational resource settings as needed. The scripts are provided as research source code and may require adaptation before execution.
 
 ## Citation
 

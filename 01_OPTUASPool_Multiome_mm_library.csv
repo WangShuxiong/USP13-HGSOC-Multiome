@@ -1,0 +1,3 @@
+"fastqs","sample","library_type"
+"FASTQ","01_OPTUASPool_Multiome-GEX_mm","Gene Expression"
+"FASTQ","01_OPTUASPool_Multiome-ATAC_mm","Chromatin Accessibility"
